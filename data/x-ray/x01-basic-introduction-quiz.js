@@ -1,0 +1,6 @@
+window.QS_DATA = window.QS_DATA || {};
+QS_DATA["data/x-ray/x01-basic-introduction-quiz.js"] = [
+{"question": "The black areas that appear on the radiograph are called", "options": ["Radiolucent", "Radiopaque", "Radiolucent & radiopaque.", "None of the above"], "correct": 0, "repeats": 2, "exams": ["Final 2018", "Supplied source s19"], "verified": true, "explanation": "p.65: Radiolucent objects permit the passage of X-ray energy with relatively little absorption and appear black on the film (e.g. pulp tissues, gingiva, caries); radiopaque structures appear light/white."},
+{"question": "Who is given credit for the discovery of X-ray", "options": ["Henri Becquerel", "Wilhelm Roentgen", "Marie Curie", "Pierre Curie"], "suggested": 1, "verified": true, "repeats": 2, "exams": ["Final 2018", "Supplied source s19"], "correct": 1, "explanation": "p.5: X-rays were discovered by (Wilhelm) Conrad Roentgen in 1895."},
+{"question": "The term used to describe the varying shades of gray on a processed radiograph:", "options": ["Color", "Contrast", "Radiolucent", "Radiopaque"], "correct": 1, "repeats": 2, "exams": ["Final 2018", "Supplied source s19"], "verified": true, "explanation": "p.164: Contrast is the degree of differentiation between the shades of the image - the gray scale between black and white."}
+];
