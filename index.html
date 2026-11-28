@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Smile</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@700;900&family=Cairo:wght@300;400;600;700&family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<!-- ===== HOME ===== -->
+<div class="screen active" id="home">
+  <div class="home-inner">
+
+    <div class="brand-section">
+      <div class="batch-name" id="batchName">دفعة 53</div>
+      <div class="brand-line"></div>
+      <div class="welcome-text">طب أسنان الازهر القاهرة 🦷</div>
+
+      <!-- العداد التنازلي -->
+      <div class="countdown-wrap">
+        <div class="countdown-label">استحملوا بعض فاضل:</div>
+        <div class="countdown-grid">
+          <div class="countdown-box">
+            <div class="countdown-val" id="cdSecs">00</div>
+            <div class="countdown-unit">Seconds</div>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-box">
+            <div class="countdown-val" id="cdMins">00</div>
+            <div class="countdown-unit">Minutes</div>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-box">
+            <div class="countdown-val" id="cdHours">00</div>
+            <div class="countdown-unit">Hours</div>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-box">
+            <div class="countdown-val" id="cdDays">00</div>
+            <div class="countdown-unit">Days</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="subjects-grid" id="subjectsGrid"></div>
+
+    <div class="signature">
+      <span class="signature-text">Created by</span>
+      <span class="signature-name">Quantum Smile</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- ===== CHAPTERS (multi-select) ===== -->
+<div class="screen" id="chapters">
+  <div class="page-inner with-bar">
+
+    <button class="back-btn" id="backToHome">← Back</button>
+
+    <div class="page-header">
+      <div class="page-icon" id="chapterIcon">🦷</div>
+      <div class="page-title" id="chapterSubjectName">Subject</div>
+      <div class="page-subtitle">Select one or more chapters</div>
+    </div>
+
+    <div class="select-tools">
+      <button class="tool-btn" id="selAll">Select all</button>
+      <button class="tool-btn" id="selNone">Clear</button>
+    </div>
+
+    <div class="chapters-grid" id="chaptersGrid"></div>
+
+  </div>
+
+  <div class="start-bar" id="startBar">
+    <div class="start-info"><b id="selCount">0</b> chapters · <b id="selQs">0</b> MCQ · <b id="selWr">0</b> Written</div>
+    <div class="type-toggle-wrap">
+      <span class="type-toggle-label">Question type</span>
+      <div class="type-toggle" id="typeToggle">
+        <button type="button" data-type="mcq" class="active">✓ MCQ</button>
+        <button type="button" data-type="written" class="active">✎ Written / Definition</button>
+      </div>
+    </div>
+    <div class="mode-toggle" id="modeToggle">
+      <button type="button" data-mode="random" class="active">🔀 Random</button>
+      <button type="button" data-mode="ordered">📋 In order</button>
+    </div>
+    <button class="start-btn" id="startBtn" disabled>Start Exam →</button>
+  </div>
+</div>
+
+<!-- ===== QUIZ ===== -->
+<div class="screen" id="quiz">
+
+  <div class="quiz-header">
+    <button class="back-btn-quiz" id="backToChapters">← Back</button>
+
+    <div class="header-center">
+      <div class="header-location">
+        <span class="header-subject" id="headerSubject">Subject</span>
+        <span class="header-sep">›</span>
+        <span class="header-chapter" id="headerChapter">Chapter</span>
+      </div>
+    </div>
+
+    <div class="quiz-stats">
+      <div class="stat-pill">Q <span id="qCurrent">1</span>/<span id="qTotal">0</span></div>
+      <div class="stat-pill">✓ <span id="qScore">0</span></div>
+      <button class="print-btn" id="btnPrint" title="Print / Save as PDF">🖨 PDF</button>
+    </div>
+  </div>
+
+  <div class="progress-bar-wrap">
+    <div class="progress-bar-fill" id="progressFill"></div>
+  </div>
+
+  <div class="question-wrap">
+    <div class="question-meta">
+      <div class="q-number" id="qNum">1</div>
+      <div class="q-topic-tag" id="qTopicTag">Topic</div>
+      <div class="q-badge" id="qRepeat" style="display:none"></div>
+    </div>
+    <div class="question-text" id="questionText">Loading…</div>
+    <div class="options-list" id="optionsList"></div>
+    <div class="feedback-box" id="feedbackBox"></div>
+    <div class="quiz-nav">
+      <button class="nav-btn btn-skip" id="btnSkip">Skip question</button>
+      <button class="nav-btn btn-next" id="btnNext" style="display:none">Next →</button>
+    </div>
+  </div>
+
+</div>
+
+<!-- ===== RESULT ===== -->
+<div class="screen" id="result">
+  <div class="result-card">
+
+    <div class="result-emoji" id="resultEmoji">🎉</div>
+    <div class="result-title" id="resultTitle">Well Done!</div>
+    <div class="result-subtitle" id="resultSubtitle">Quiz Complete</div>
+
+    <div class="score-ring">
+      <svg width="130" height="130" viewBox="0 0 130 130">
+        <defs>
+          <linearGradient id="scoreGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" style="stop-color:#1a4db5"/>
+            <stop offset="100%" style="stop-color:#ffd700"/>
+          </linearGradient>
+        </defs>
+        <circle class="ring-bg" cx="65" cy="65" r="55"/>
+        <circle class="ring-fill" id="ringFill" cx="65" cy="65" r="55"/>
+      </svg>
+      <div class="score-text">
+        <div class="score-percent" id="scorePct">0%</div>
+        <div class="score-label">Score</div>
+      </div>
+    </div>
+
+    <div class="result-stats">
+      <div class="result-stat">
+        <div class="result-stat-val green" id="resCorrect">0</div>
+        <div class="result-stat-label">Correct</div>
+      </div>
+      <div class="result-stat">
+        <div class="result-stat-val red" id="resWrong">0</div>
+        <div class="result-stat-label">Wrong</div>
+      </div>
+      <div class="result-stat">
+        <div class="result-stat-val gold" id="resTotal">0</div>
+        <div class="result-stat-label" id="resTotalLabel">MCQ</div>
+      </div>
+    </div>
+
+    <div class="result-actions"><button class="restart-btn" id="restartBtn">↺ Retry</button><button class="home-btn" id="homeBtn">🏠 Home</button></div>
+    <div><button class="review-btn" id="reviewBtn">Review mistakes</button></div>
+
+    <div class="signature">
+      <span class="signature-text">Created by</span>
+      <span class="signature-name">Quantum Smile</span>
+    </div>
+
+  </div>
+
+  <button class="review-close" id="reviewClose">Close</button>
+  <div class="wrong-review-section" id="wrongReviewSection"></div>
+</div>
+
+<!-- ===== PRINT MODAL ===== -->
+<div class="modal" id="printModal">
+  <div class="modal-card">
+    <div class="modal-title">🖨 Print / Save as PDF</div>
+    <p class="modal-text">Choose what to print. In the print dialog pick <b>"Save as PDF"</b>.</p>
+    <button class="modal-btn" id="printQ">Questions only</button>
+    <button class="modal-btn primary" id="printQA">Questions + answer key</button>
+    <button class="modal-btn ghost" id="printCancel">Cancel</button>
+  </div>
+</div>
+
+<!-- Printable exam (hidden on screen) -->
+<div id="printArea"></div>
+
+<!-- Loading -->
+<div class="loading-overlay" id="loadingOverlay">
+  <div class="loading-spinner"></div>
+  <div class="loading-text">Loading…</div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/data-loader.js"></script>
+<script src="js/state.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/home.js"></script>
+<script src="js/question-helpers.js"></script>
+<script src="js/chapters.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/result.js"></script>
+<script src="js/print.js"></script>
+<script src="js/countdown.js"></script>
+<script src="js/analytics.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

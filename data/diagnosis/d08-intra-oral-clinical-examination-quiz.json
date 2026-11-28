@@ -1,0 +1,1033 @@
+[
+ {
+  "question": "A Solid lesion larger than papule, from 0.5 to 2cm, occurring in skin or mucous membrane is:",
+  "options": [
+   "Plaque.",
+   "Vesicles.",
+   "Macules.",
+   "Nodule."
+  ],
+  "correct": 3,
+  "repeats": 4,
+  "exams": [
+   "Final 2020",
+   "MCQ 2021",
+   "Final 2022",
+   "Final 2023"
+  ],
+  "verified": true,
+  "explanation": "p.36: A nodule is a solid lesion (0.5-2 cm), larger than a papule, occurring in skin or mucous membrane."
+ },
+ {
+  "question": "Multiple oral lesions resembling recurrent aphthous ulceration, genital ulcer, skin lesions and conjunctivitis, these features are present in:",
+  "options": [
+   "Sjogran syndrome.",
+   "Steven_Johnson syndrome.",
+   "Reiters syndrome.",
+   "Behcet syndrome."
+  ],
+  "correct": 3,
+  "repeats": 4,
+  "exams": [
+   "Final 2020",
+   "MCQ 2021",
+   "Mid 2022",
+   "Final 2022"
+  ],
+  "verified": true,
+  "explanation": "p.45: Behcet syndrome: multiple oral lesions resembling recurrent aphthous ulcers, genital ulcers, skin lesions (mostly pustules) and conjunctivitis with photophobia."
+ },
+ {
+  "question": "Fordyce's granules are an ectopic eruption, while Linea alba buccalis is:",
+  "options": [
+   "Normal structure.",
+   "Pathological lesion.",
+   "Abnormal structure.",
+   "Frictional thickening of cheeks."
+  ],
+  "correct": 3,
+  "repeats": 3,
+  "exams": [
+   "Mid 2024",
+   "Mid 2024 (B)",
+   "Final Aug 2024"
+  ],
+  "verified": true,
+  "explanation": "p.53: Linea alba buccalis is a white line caused by the buccinator muscle pressing the mucosa against the teeth in the line of occlusion (frictional/functional thickening), a variation of normal anatomy."
+ },
+ {
+  "question": "Competent lip is:",
+  "options": [
+   "Sealed without muscle tension.",
+   "Sealed with muscle tension.",
+   "Not sealed.",
+   "None of the above."
+  ],
+  "correct": 0,
+  "repeats": 3,
+  "exams": [
+   "Final 2020",
+   "MCQ 2021",
+   "Final 2022"
+  ],
+  "verified": true,
+  "explanation": "p.51: Competent lips are sealed without muscle tension."
+ },
+ {
+  "question": "Patches are larger than macule, and Nodule is larger than papule.",
+  "options": [
+   "The first statement is true, the second one is false.",
+   "The first statement is false, the second one is true.",
+   "Both statements are false",
+   "Both statements are true."
+  ],
+  "correct": 3,
+  "repeats": 2,
+  "exams": [
+   "Final May 2024",
+   "Final Aug 2024"
+  ],
+  "verified": true,
+  "explanation": "p.36: A patch is a large macule (1 cm or more); a nodule is larger than a papule. Both statements true."
+ },
+ {
+  "question": "All the following are secondary lesion except:",
+  "options": [
+   "Ulcer.",
+   "Fissure.",
+   "Scare.",
+   "Bullae."
+  ],
+  "correct": 3,
+  "repeats": 2,
+  "exams": [
+   "Mid 2024",
+   "Mid 2024 (B)"
+  ],
+  "verified": true,
+  "explanation": "p.36-37: Bullae are primary lesions; ulcers, fissures and scars (keloids) are secondary lesions."
+ },
+ {
+  "question": "Increased thickness of epithelium, decreased vascularity and increased keratin layer make the color of oral mucosa:",
+  "options": [
+   "Pale pink.",
+   "Pink.",
+   "Red.",
+   "White."
+  ],
+  "correct": 3,
+  "repeats": 2,
+  "exams": [
+   "Mid 2024",
+   "Mid 2024 (B)"
+  ],
+  "verified": true,
+  "explanation": "p.30: Increased epithelial thickness and keratin with decreased vascularity make the mucosa appear white (thinning and increased vascularity make it red)."
+ },
+ {
+  "question": "Warm, fluctuant swellings at palatal region related to carious upper first molar; showing yellow or yellowish white color with aspiration. the diagnosis will be:",
+  "options": [
+   "Odontogenic kerato cyst.",
+   "Ameloplastoma.",
+   "Acute dentoalveolar abscess.",
+   "Hamartoma."
+  ],
+  "correct": 2,
+  "repeats": 2,
+  "exams": [
+   "Mid 2024",
+   "Mid 2024 (B)"
+  ],
+  "verified": true,
+  "explanation": "p.13,31: A warm fluctuant swelling yielding pus related to a carious tooth = acute dentoalveolar abscess (throbbing pain from pus accumulation)."
+ },
+ {
+  "question": "Which lesion of the following is elevated:",
+  "options": [
+   "Macule.",
+   "Papule.",
+   "Patches.",
+   "Ecchymosis."
+  ],
+  "correct": 1,
+  "repeats": 2,
+  "exams": [
+   "Mid 2024",
+   "Mid 2024 (B)"
+  ],
+  "verified": true,
+  "explanation": "p.36: Papules are solid elevated lesions; macules, patches and ecchymosis are flat (non-elevated)."
+ },
+ {
+  "question": "Bloody crusted appearance is a finding of:",
+  "options": [
+   "Erythema multiform.",
+   "Anaemia.",
+   "Haemophilia.",
+   "Leukemia."
+  ],
+  "verified": true,
+  "repeats": 2,
+  "exams": [
+   "Mid 2024",
+   "Mid 2024 (B)"
+  ],
+  "correct": 0,
+  "explanation": "p.52: A bloody crusted appearance of the lip is a finding of erythema multiforme."
+ },
+ {
+  "question": "Oral cancer must be suspected especially when there is a single oral lesion persisting for more than",
+  "options": [
+   "4 weeks.",
+   "5 weeks.",
+   "2 weeks.",
+   "1 week."
+  ],
+  "verified": false,
+  "note": "Not stated in the supplied book. Standard teaching: a single oral lesion persisting for more than 2 weeks should raise suspicion of malignancy. Confirm with the doctor.",
+  "repeats": 2,
+  "exams": [
+   "Mid 2024",
+   "Mid 2024 (B)"
+  ]
+ },
+ {
+  "question": "Racial pigmentation has:",
+  "options": [
+   "Sudden onset.",
+   "Gradual onset.",
+   "Insidious onset."
+  ],
+  "correct": 2,
+  "repeats": 2,
+  "exams": [
+   "Mid 2024",
+   "Mid 2024 (B)"
+  ],
+  "verified": true,
+  "explanation": "p.12: Racial pigmentation is a physiologic condition with insidious onset (discovered by chance)."
+ },
+ {
+  "question": "Palpation of the hard palate is performed by:",
+  "options": [
+   "Bilateral palpation.",
+   "bidigital palpation.",
+   "Digital palpation.",
+   "all of the above."
+  ],
+  "correct": 2,
+  "repeats": 2,
+  "exams": [
+   "Mid 2021",
+   "Final 2023"
+  ],
+  "verified": true,
+  "explanation": "p.32,54: Palpation of the hard palate/palatal alveolus is performed digitally (one finger); bimanual is for floor of mouth and cheek, bidigital for thin tissues like the lips, bilateral for symmetrical structures."
+ },
+ {
+  "question": "The following are common lesions of the soft palate except:",
+  "options": [
+   "Herpangina.",
+   "Herpes zoster.",
+   "Recurrent apthous ulcer.",
+   "None of the above."
+  ],
+  "correct": 3,
+  "repeats": 2,
+  "exams": [
+   "Mid 2021",
+   "Final 2023"
+  ],
+  "verified": true,
+  "explanation": "p.55: Common soft palate lesions include herpangina, herpes zoster and recurrent aphthous ulcer - no exception."
+ },
+ {
+  "question": "Erythernamultiformis characterized by:",
+  "options": [
+   "Gradual onset",
+   "Sudden onset.",
+   "Insidious onset",
+   "none of the ab[cut off]"
+  ],
+  "correct": 1,
+  "repeats": 2,
+  "exams": [
+   "MCQ 2021",
+   "Final 2022"
+  ],
+  "verified": true,
+  "explanation": "p.12: Erythema multiforme is an acute inflammatory condition with sudden onset."
+ },
+ {
+  "question": "Dental fluorosis is an:",
+  "options": [
+   "Intrinsic teeth staining.",
+   "extrinsic teeth staining.",
+   "Carious lesion.",
+   "None of the above."
+  ],
+  "correct": 0,
+  "repeats": 2,
+  "exams": [
+   "MCQ 2021",
+   "Final 2022"
+  ],
+  "verified": true,
+  "explanation": "p.58: Dental fluorosis (mottling) is an intrinsic tooth staining."
+ },
+ {
+  "question": "Pulp vitality can be tested by:",
+  "options": [
+   "Heat testing",
+   "Cold testing",
+   "Electrical pulp testing.",
+   "all of the[cut off]"
+  ],
+  "correct": 3,
+  "repeats": 2,
+  "exams": [
+   "MCQ 2021",
+   "Final 2022"
+  ],
+  "verified": true,
+  "explanation": "p.78: Pulp vitality can be tested by heat, cold and electrical pulp testing."
+ },
+ {
+  "question": "Necrotizing periodontal diseases give a smell like:",
+  "options": [
+   "Foetid odour.",
+   "Garlic or bad odour.",
+   "Acetone odour.",
+   "Urine smell."
+  ],
+  "correct": 0,
+  "repeats": 1,
+  "exams": [
+   "Final May 2024"
+  ],
+  "verified": true,
+  "explanation": "p.15: ANUG (necrotizing periodontal disease) gives a characteristic fetid odor."
+ },
+ {
+  "question": "What is the most common site of oral cancer:",
+  "options": [
+   "Tongue.",
+   "Palate.",
+   "Cheek mucosa.",
+   "Gingiva"
+  ],
+  "repeats": 1,
+  "exams": [
+   "Final May 2024"
+  ],
+  "verified": false,
+  "note": "Bank answer A (tongue). The supplied book does not rank oral cancer sites; standard teaching: the tongue (lateral border) is the most common intra-oral site. Confirm with the doctor.",
+  "suggested": 0
+ },
+ {
+  "question": "Cyanotic or bluish lip may indicate:",
+  "options": [
+   "Heart failure and lung diseases.",
+   "Diabetes mellitus.",
+   "Hyperthyroidism.",
+   "Lichen planus."
+  ],
+  "correct": 0,
+  "repeats": 1,
+  "exams": [
+   "Final May 2024"
+  ],
+  "verified": true,
+  "explanation": "p.52: A cyanotic or bluish lip may indicate heart diseases including heart failure and congenital heart disease, and lung diseases."
+ },
+ {
+  "question": "Bloody crusted appearance is a sign of:",
+  "options": [
+   "Erythemamultiform.",
+   "Anemia.",
+   "Haemophilia.",
+   "Leokemia."
+  ],
+  "correct": 0,
+  "repeats": 1,
+  "exams": [
+   "Final May 2024"
+  ],
+  "verified": true,
+  "explanation": "p.52: Bloody crusted appearance is a finding of erythema multiforme."
+ },
+ {
+  "question": "Bloody crusted appearance is a sign of:",
+  "options": [
+   "Erythema multiforme.",
+   "Anemia.",
+   "Haemophilia.",
+   "Leukemia"
+  ],
+  "correct": 0,
+  "repeats": 1,
+  "exams": [
+   "Final Aug 2024"
+  ],
+  "verified": true,
+  "explanation": "p.52: Bloody crusted appearance is a finding of erythema multiforme."
+ },
+ {
+  "question": "The mucosal changes from pink to red is due to:",
+  "options": [
+   "Thinning of the epithelium.",
+   "An increasing of vascularity.",
+   "A dissolution of part of the collagen content.",
+   "all of the above."
+  ],
+  "correct": 3,
+  "repeats": 1,
+  "exams": [
+   "Final 2023"
+  ],
+  "verified": true,
+  "explanation": "p.30: Pink-to-red mucosal change is due to thinning of the epithelium, increased vascularity and dissolution of part of the collagen content."
+ },
+ {
+  "question": "Hemorrhagic crust is seen in:",
+  "options": [
+   "Erythema multiforme.",
+   "Herpes labialis",
+   "A&b.",
+   "None of the above."
+  ],
+  "correct": 1,
+  "repeats": 1,
+  "exams": [
+   "Mid 2021"
+  ],
+  "verified": true,
+  "explanation": "p.52: Hemorrhagic crust is seen with herpes labialis (bloody crusted appearance = erythema multiforme)."
+ },
+ {
+  "question": "The following conditions are associated with atrophy of tongue coating except:",
+  "options": [
+   "Vitamin deficiency",
+   "drug reactions",
+   "Mouth breathers.",
+   "lichen planus."
+  ],
+  "correct": 2,
+  "repeats": 1,
+  "exams": [
+   "Mid 2021"
+  ],
+  "verified": true,
+  "explanation": "p.57: Atrophy of tongue coating occurs with anemia and vitamin deficiency, drug reactions, lichen planus and geographic tongue - mouth breathing is not listed."
+ },
+ {
+  "question": "Persistent [cut off]",
+  "options": [
+   "Lup[cut off]",
+   "[cut off]",
+   "lic[cut off]",
+   "[cut off]"
+  ],
+  "verified": false,
+  "note": "Question and options are cut off at the page edge in the source exam scan; cannot be answered. Needs the original paper or the doctor.",
+  "repeats": 1,
+  "exams": [
+   "MCQ 2021"
+  ]
+ },
+ {
+  "question": "Typ[cut off]",
+  "options": [
+   "[cut off]",
+   "[cut off]",
+   "Lead intoxication.",
+   "Reiter's syndrome."
+  ],
+  "verified": false,
+  "note": "Question stem and most options are cut off in the source exam scan; cannot be answered. Needs the original paper or the doctor.",
+  "repeats": 1,
+  "exams": [
+   "MCQ 2021"
+  ]
+ },
+ {
+  "question": "Brownish pigmentation of lips is seen in:",
+  "options": [
+   "Racial pigmentation.",
+   "Addison's disease.",
+   "Hereditary intestinal polyposis.",
+   "All the above."
+  ],
+  "correct": 3,
+  "repeats": 1,
+  "exams": [
+   "Final 2020"
+  ],
+  "verified": true,
+  "explanation": "p.52: Brownish lip pigmentation may be racial or reflect diseases such as Addison's disease and hereditary intestinal polyposis."
+ },
+ {
+  "question": "The structure in the buccal mucosa:",
+  "options": [
+   "frictional keratosis",
+   "Linea alba buccalis",
+   "Fordyce's granules"
+  ],
+  "repeats": 1,
+  "exams": [
+   "Final 2020 (Practical)"
+  ],
+  "verified": true,
+  "images": [
+   "data/source4-crops/s4_p076_buccal_mucosa.jpg"
+  ],
+  "correct": 1,
+  "explanation": "p.53: Linea alba buccalis is the white line on the buccal mucosa corresponding to the occlusal line of the teeth."
+ },
+ {
+  "question": "Up on stretching of the buccal mucosa:",
+  "options": [
+   "The lesion will disappear",
+   "No change",
+   "Will be more accentuate"
+  ],
+  "correct": 1,
+  "repeats": 1,
+  "exams": [
+   "Final 2020 (Practical)"
+  ],
+  "verified": true,
+  "explanation": "p.53: Linea alba does not change on stretching (leukoedema is the one that fades/disappears on stretching).",
+  "images": [
+   "data/source4-crops/s4_p076_buccal_mucosa.jpg"
+  ]
+ },
+ {
+  "question": "A 33 years old male patient presented to our clinic complaining from a diffuse swelling of the lips especially the lower lip. Usually soft and exhibits no pitting upon pressure. Scaling, fissuring and pustules have been reported at the vermilion border. The most appropriate diagnosis is",
+  "options": [
+   "Mucocele",
+   "Papilloma and moist warts",
+   "Chelitiis granulomatosa"
+  ],
+  "correct": 2,
+  "repeats": 1,
+  "exams": [
+   "Final 2020 (Practical)"
+  ],
+  "verified": true,
+  "explanation": "p.52: Cheilitis granulomatosa is a diffuse soft swelling of the lips (especially the lower lip) with no pitting on pressure.",
+  "images": [
+   "data/source4-crops/s01_p028_q7_lip_swelling.jpg"
+  ]
+ },
+ {
+  "question": "A 25 years old male patient presented to the clinic complaining from circumscribed changes in lip color, without elevation or depression. The lesion which appear is:",
+  "options": [
+   "Macules",
+   "Papules",
+   "Pustules"
+  ],
+  "correct": 0,
+  "repeats": 1,
+  "exams": [
+   "Final 2020 (Practical)"
+  ],
+  "verified": true,
+  "explanation": "p.36: Macules are circumscribed flat color changes; a circumscribed non-elevated lip lesion fits a macule.",
+  "images": [
+   "data/source4-crops/s01_p028_q8_lip_macule.jpg"
+  ]
+ },
+ {
+  "question": "A 3 years child patient presented to the clinic, complaining from this shape of his teeth, after examination Hutchinson incisors were found. The most appropriate manifestation for the diagnosis of:",
+  "options": [
+   "congenital syphilis",
+   "Tuberculosis",
+   "csarcoidisis"
+  ],
+  "correct": 0,
+  "repeats": 1,
+  "exams": [
+   "Final 2020 (Practical)"
+  ],
+  "verified": true,
+  "explanation": "p.45,59: Hutchinson's incisors (screwdriver-shaped, notched incisors) indicate congenital syphilis.",
+  "images": [
+   "data/source4-crops/s01_p028_q10_hutchinson_incisors.jpg"
+  ]
+ },
+ {
+  "question": "A small blister of less than 0.5cm is termed:",
+  "options": [
+   "Vesicle",
+   "Bulla",
+   "Nodule",
+   "Plaque"
+  ],
+  "correct": 0,
+  "repeats": 1,
+  "exams": [
+   "Mid 2020"
+  ],
+  "verified": true,
+  "explanation": "p.36-37: Vesicles are small fluid-filled blisters smaller than bullae (bullae measure 0.5 cm to several cm)."
+ },
+ {
+  "question": "Ecchymosis is characterized by:",
+  "options": [
+   "A large raised tender area",
+   "Blanching on pressure",
+   "Numerous pinpoint discolored area",
+   "A large discolored surface area with no visible swelling"
+  ],
+  "correct": 3,
+  "repeats": 1,
+  "exams": [
+   "Mid 2020"
+  ],
+  "verified": true,
+  "explanation": "p.53: Ecchymosis is a large non-elevated discolored (bluish-red) area due to blood extravasation; it does not blanch on pressure."
+ },
+ {
+  "question": "The base of an ulcer is examined by:",
+  "options": [
+   "Inspection",
+   "Palpation",
+   "Olfaction",
+   "Trans-illumination"
+  ],
+  "correct": 1,
+  "repeats": 1,
+  "exams": [
+   "Mid 2020"
+  ],
+  "verified": true,
+  "explanation": "p.38: The base of an ulcer is examined by palpation (to detect induration)."
+ },
+ {
+  "question": "The indurated base might indicate the following Except :",
+  "options": [
+   "A long standing lesion.",
+   "Body response to mild contentious trauma",
+   "Malignant transformation",
+   "Aphthous ulcer."
+  ],
+  "correct": 3,
+  "repeats": 1,
+  "exams": [
+   "Mid 2020"
+  ],
+  "verified": true,
+  "explanation": "p.33,38: Induration (hardness without calcification) suggests a long-standing lesion or malignant transformation; an aphthous ulcer is soft, not indurated."
+ },
+ {
+  "question": "Excessive formation of scar tissue beyond the wound margin is called",
+  "options": [
+   "A fibro-epithelial polyp.",
+   "A fibroma.",
+   "A keloid.",
+   "Epithelial hyperplasia."
+  ],
+  "correct": 2,
+  "repeats": 1,
+  "exams": [
+   "Final 2018"
+  ],
+  "verified": true,
+  "explanation": "p.37: A keloid is excessive scar tissue formation beyond the wound margin."
+ },
+ {
+  "question": "The physiologic wear of hard dental tissue resulting from tooth brushing is known as",
+  "options": [
+   "Decalcification.",
+   "Attrition.",
+   "Abrasion.",
+   "Erosion.",
+   "Abfraction."
+  ],
+  "repeats": 1,
+  "exams": [
+   "Final 2018"
+  ],
+  "verified": false,
+  "note": "Bank answer B (attrition). Standard teaching: attrition is physiological wear from tooth-to-tooth contact, while abrasion is mechanical wear from an external agent such as tooth brushing - so 'abrasion' fits better. Not defined in the supplied book. Confirm with the doctor.",
+  "suggested": 1
+ },
+ {
+  "question": "Which of the following are salivary glands, EXCEPT",
+  "options": [
+   "Parotid gland",
+   "Von Ebner gland",
+   "Submandibular gland",
+   "Sublingual gland",
+   "Thyroid gland"
+  ],
+  "repeats": 1,
+  "exams": [
+   "Final 2018"
+  ],
+  "verified": false,
+  "suggested": 4,
+  "note": "Answer retained from the exam bank; the supplied book does not cover this question. Confirm with the doctor."
+ },
+ {
+  "question": "Which of the following is duct of parotid gland?",
+  "options": [
+   "Wharton duct",
+   "Bathalin duct",
+   "Rivinus duct",
+   "Minor salivary glands duct",
+   "Stenson's duct"
+  ],
+  "correct": 4,
+  "repeats": 1,
+  "exams": [
+   "Final 2018"
+  ],
+  "verified": true,
+  "explanation": "p.53: The parotid gland opens via Stenson's duct (opposite the maxillary second molar)."
+ },
+ {
+  "question": "How can a periodontal pocket be recognized",
+  "options": [
+   "X-Ray",
+   "Periodontal probe / Calibrated probe",
+   "Study cast",
+   "Bitewing radiograph",
+   "Sharp explorer"
+  ],
+  "correct": 1,
+  "repeats": 1,
+  "exams": [
+   "Final 2018"
+  ],
+  "verified": true,
+  "explanation": "p.56: A periodontal pocket is recognized and measured with the (calibrated) periodontal probe."
+ },
+ {
+  "question": "All of the following are keratinized EXCEPT of",
+  "options": [
+   "Buccal mucosa",
+   "Palatal epithelium",
+   "Alveolar mucosa",
+   "Free gingiva",
+   "Attached gingiva"
+  ],
+  "verified": false,
+  "note": "Ambiguous question: both buccal mucosa and alveolar mucosa are non-keratinized (palate and gingiva are keratinized), so two options could be the 'exception'. The book does not settle it - confirm with the doctor.",
+  "repeats": 1,
+  "exams": [
+   "Final 2018"
+  ]
+ },
+ {
+  "question": "In teeth with complete pulp necrosis, the periapical area is involved if: 1. There is pain to thermal stimuli. 2. There is pain on percussion. 3. The tooth throbs when the patient is lying down. 4. The radiograph shows an apical radiolucency.",
+  "options": [
+   "(1) (2) (3)",
+   "(1) and (3)",
+   "(2) and (4)",
+   "(4) only",
+   "All of the above"
+  ],
+  "verified": false,
+  "note": "The question stem and option list are incomplete in the source exam scan; cannot be answered reliably. Needs the original paper or the doctor.",
+  "repeats": 1,
+  "exams": [
+   "Final 2018"
+  ]
+ },
+ {
+  "question": "Tooth mobility may be due to: 1. Excessive occlusal force. 2. Decreased osseous support. 3. Periodontal abscess. 4. Gingival inflammation.",
+  "options": [
+   "(1) (2) (3)",
+   "(1) and (3)",
+   "(2) and (4)",
+   "(4) only",
+   "All of the above."
+  ],
+  "correct": 0,
+  "repeats": 1,
+  "exams": [
+   "Final 2018"
+  ],
+  "verified": true,
+  "explanation": "Tooth mobility results from excessive occlusal forces, decreased osseous support and periapical/periodontal inflammation (p.56,59) - statements 1, 2 and 3."
+ },
+ {
+  "question": "The earliest clinical sign of gingivitis is:",
+  "options": [
+   "Change in color of the attached gingiva",
+   "Bleeding on probing",
+   "Increase tooth mobility",
+   "Change in consistency of the attached gingiva",
+   "Pocket formation"
+  ],
+  "correct": 1,
+  "repeats": 1,
+  "exams": [
+   "Final 2018"
+  ],
+  "verified": true,
+  "explanation": "p.55: Bleeding (on probing) is the earliest clinical sign of gingival inflammation; color/consistency changes and pocket formation come later."
+ },
+ {
+  "question": "Clinical examination of the cheek is accomplished by:",
+  "options": [
+   "Inspection.",
+   "Bidigital palpation.",
+   "Inspection and palpation.",
+   "None of the above."
+  ],
+  "correct": 2,
+  "repeats": 1,
+  "exams": [
+   "Final 2016"
+  ],
+  "verified": true,
+  "explanation": "p.53: Examination of the cheek is accomplished by inspection and palpation."
+ },
+ {
+  "question": "linea alba buccalis is a white line seen corresponding to the line of occlusion of the teeth( ).",
+  "type": "written",
+  "answer": "True",
+  "repeats": 3,
+  "exams": [
+   "MCQ 2021",
+   "Mid 2022",
+   "Final 2022"
+  ],
+  "verified": true,
+  "explanation": "p.53: Linea alba buccalis is a white line corresponding to the line of occlusion of the teeth."
+ },
+ {
+  "question": "Papules are circumscribed variously shaped solid elevations of varying sizes from a lead to 1 cm in diameter with visible fluids ( )",
+  "type": "written",
+  "answer": "True",
+  "repeats": 2,
+  "exams": [
+   "MCQ 2021",
+   "Final 2022"
+  ],
+  "verified": true,
+  "explanation": "p.36: Papules ARE circumscribed, variously shaped solid elevations up to 1 cm with no visible fluid - the statement matches the book. Bank answer was False; changed to True. Confirm with the doctor.",
+  "note": "Corrected from the question bank - confirm with the doctor."
+ },
+ {
+  "question": "Bloody crusted appearance of lip is a finding of pemphigus valgaris ( ).",
+  "type": "written",
+  "answer": "False",
+  "repeats": 2,
+  "exams": [
+   "MCQ 2021",
+   "Final 2022"
+  ],
+  "verified": true,
+  "explanation": "p.52: A bloody crusted appearance of the lip is a finding of erythema multiforme, not pemphigus vulgaris."
+ },
+ {
+  "question": "The malignant ulcer is very painful in early stage",
+  "type": "written",
+  "answer": "False",
+  "repeats": 2,
+  "exams": [
+   "Mid 2020",
+   "Final 2020 (Practical)"
+  ],
+  "verified": true,
+  "explanation": "Malignant ulcers are typically painless in the early stage (pain suggests inflammation); standard teaching consistent with the induration/malignancy notes on p.33,38."
+ },
+ {
+  "question": "Mention Primary and secondary lesions affecting oral mucosa and skin and define 5 types.",
+  "type": "written",
+  "verified": true,
+  "repeats": 1,
+  "exams": [
+   "Final May 2024"
+  ],
+  "answer": "Primary lesions (gross appearance of the original lesion): macule/patch, lichenification, atrophy, papule, plaque, nodule, vesicle, bulla, pustule. Definitions: macule = circumscribed flat color change without elevation; patch = large macule over 1 cm; papule = solid elevation up to 1 cm without fluid; plaque = broad slightly elevated leathery area; nodule = solid lesion 0.5-2 cm arising in deeper tissues; vesicle/bulla = fluid-filled elevations (bulla larger, 0.5 cm or more); pustule = pus-filled elevation; atrophy = loss of tissue substance; lichenification = thickening of epidermis with inflammation. Secondary lesions (develop on top of primary lesions): scales (exfoliation), ulcers, fissures, erosions, crusts and keloids.",
+  "explanation": "p.36-38."
+ },
+ {
+  "question": "Describe examination of lip and labial mucosa (type of lip, lesions, and color changes)",
+  "type": "written",
+  "verified": true,
+  "repeats": 1,
+  "exams": [
+   "Final Aug 2024"
+  ],
+  "answer": "Examination of the lip and labial mucosa: begin with the patient relaxed to note lip morphology and seal (normally the lips are sealed without muscle tension = competent lip; apart lips may indicate mouth breathing); note the lip line at rest and smiling; palpate bidigitally for consistency, pliability and induration. Specific lesions: cheilitis glandularis, cheilitis granulomatosa, lip pits, commissural pits, cleft lip, double lip, angular cheilitis, high frenum attachment, smoker's patch, mucocele, mucocutaneous-ocular syndromes, contact allergy and actinic keratosis. Color changes: pale (anemia), cyanotic/bluish (heart failure, congenital heart disease, lung disease), brownish pigmentation (racial, Addison's, hereditary intestinal polyposis), yellow spots (Fordyce's granules), bloody crusts (erythema multiforme), hemorrhagic crust (herpes labialis), bluish-red spots (petechiae, ecchymosis, hematoma).",
+  "explanation": "p.51-53."
+ },
+ {
+  "question": "Significance of examination of the mouth floor.",
+  "type": "written",
+  "verified": true,
+  "repeats": 1,
+  "exams": [
+   "Final 2023"
+  ],
+  "answer": "Significance of floor-of-mouth examination: inspection (tongue raised) assesses the lingual frenum, orifices of the sublingual and submandibular glands, lingual veins and any mucosal change; bimanual palpation detects enlarged submandibular/submental lymph nodes, salivary stones along Wharton's ducts and nodular enlargement of the salivary glands; common lesions include mucous retention cyst, ranula, salivary stones and tongue tie; mandibular tori may be found.",
+  "explanation": "p.55."
+ },
+ {
+  "question": "Common lesions of the hard palate include Pizza burn, cleft palate, minor salivar[cut off] gland tumor, nicotinic stomatitis & torus palatinus ( ).",
+  "type": "written",
+  "answer": "True",
+  "repeats": 1,
+  "exams": [
+   "Mid 2022"
+  ],
+  "verified": true,
+  "explanation": "p.54: Common hard palate lesions include pizza burn, cleft palate, minor salivary gland tumors, nicotinic stomatitis, torus palatinus, inflammatory papillary hyperplasia and cysts."
+ },
+ {
+  "question": "Conditions associated with atrophy of tongue coating include: anemia and vitami[cut off] deficiency, drug reactions, lichen planus, and febrile illness ( ).",
+  "type": "written",
+  "answer": "True",
+  "repeats": 1,
+  "exams": [
+   "Mid 2022"
+  ],
+  "verified": true,
+  "explanation": "p.57: The most common conditions associated with atrophy of tongue coating include anemia and vitamin deficiency (also drug reactions, lichen planus, geographic tongue) - the statement is true. Bank answer was False; changed. Confirm with the doctor.",
+  "note": "Corrected from the question bank - confirm with the doctor."
+ },
+ {
+  "question": "Atrophy means discontinuity of oral epithelium",
+  "type": "written",
+  "answer": "False",
+  "repeats": 1,
+  "exams": [
+   "Final 2020 (Practical)"
+  ],
+  "verified": true,
+  "explanation": "p.36: Atrophy is loss of thickness or substance of tissue, not discontinuity of the epithelium (that describes an ulcer)."
+ },
+ {
+  "question": "Dental erosion is the mechanical wear of the teeth",
+  "type": "written",
+  "answer": "False",
+  "repeats": 1,
+  "exams": [
+   "Final 2020 (Practical)"
+  ],
+  "verified": true,
+  "explanation": "p.59: Erosion is chemical loss of tooth tissue; mechanical wear is attrition or abrasion."
+ },
+ {
+  "question": "State True (A) or False (B): Cytotoxic drugs and antimetabolites used in chemotherapy may produce oral ulceration, bleeding and increased tendency for infection .",
+  "options": [
+   "True",
+   "False"
+  ],
+  "correct": 0,
+  "repeats": 1,
+  "exams": [
+   "Final 2020 (Oral)"
+  ],
+  "verified": true,
+  "explanation": "p.22: Cytotoxic drugs and antimetabolites used in chemotherapy may produce oral ulceration, bleeding and increased tendency to infection."
+ },
+ {
+  "question": "State True (A) or False (B): Oral ulceration means complete loss of epithelium.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "correct": 0,
+  "repeats": 1,
+  "exams": [
+   "Final 2020 (Oral)"
+  ],
+  "verified": true,
+  "explanation": "p.38: An ulcer is a defect or break in the continuity of the entire epithelium."
+ },
+ {
+  "question": "Pharyngeal tonsils are normally found in the mucous membrane of the Lateral wall of the pharynx.",
+  "type": "written",
+  "answer": "True (from red tick/cross marks on paper; heading: State true or false)",
+  "repeats": 1,
+  "exams": [
+   "Mid 2020"
+  ],
+  "verified": false,
+  "note": "Marked True on the paper. Standard anatomy places the pharyngeal tonsil (adenoid) in the posterior wall/roof of the nasopharynx, not the lateral wall; the book does not state its location. Confirm with the doctor."
+ },
+ {
+  "question": "Acute herpetic gingivostomatitis is common in old age.",
+  "type": "written",
+  "answer": "False",
+  "repeats": 1,
+  "exams": [
+   "Mid 2020"
+  ],
+  "verified": true,
+  "explanation": "p.8,13: Acute (primary) herpetic gingivostomatitis occurs commonly in childhood, not old age."
+ },
+ {
+  "question": "Jews are more prone to develop pemphigus vulgaris.",
+  "type": "written",
+  "answer": "True",
+  "repeats": 1,
+  "exams": [
+   "Quiz 2020"
+  ],
+  "verified": true,
+  "explanation": "p.8: Jews are more prone to develop pemphigus vulgaris."
+ },
+ {
+  "question": "Traumatic ulcer may be multiple in its distribution.",
+  "type": "written",
+  "answer": "False",
+  "repeats": 1,
+  "exams": [
+   "Quiz 2020"
+  ],
+  "verified": true,
+  "explanation": "p.14: A traumatic ulcer is a solitary lesion."
+ },
+ {
+  "question": "Herpes zoster infection has bilateral distribution.",
+  "type": "written",
+  "answer": "False",
+  "repeats": 1,
+  "exams": [
+   "Quiz 2020"
+  ],
+  "verified": true,
+  "explanation": "p.14: Herpes zoster has a unilateral distribution."
+ },
+ {
+  "question": "Differential diagnosis of oral keratotic lesions (6 marks)",
+  "type": "written",
+  "verified": true,
+  "repeats": 1,
+  "exams": [
+   "Final 2018"
+  ],
+  "answer": "Differential diagnosis of oral keratotic (white) lesions: frictional keratosis (at friction sites, disappears with cause removal), aspirin/chemical burn (necrotic white slough), candidiasis (creamy plaques that wipe off), leukoplakia (smooth white plaque that does not scrape off), plaque-type lichen planus (rough/pebbled surface from coalescence of minute papules - distinguished from smooth leukoplakia by the magnifying lens), and lupus erythematosus; leukoedema and linea alba are normal variations (leukoedema fades on stretching).",
+  "explanation": "p.30-31,53."
+ },
+ {
+  "question": "Clinical examination of the tongue.",
+  "type": "written",
+  "verified": true,
+  "repeats": 1,
+  "exams": [
+   "Final 2017"
+  ],
+  "answer": "Clinical examination of the tongue: assess color, size and shape, the condition of the papillae and any disturbances; examine the dorsum (relatively rough from papillae), the ventral aspect (patient touches the palate with the tongue tip) and the lateral borders (tongue wrapped in gauze and gently drawn out); bidigital palpation for consistency. Note coating changes - hypertrophy (increased coating) or atrophy/depapillation (seen in anemia and vitamin deficiency, drug reactions, lichen planus, geographic tongue). Common lesions: developmental disturbances (aglossia, microglossia, macroglossia, tongue-tie, bifid and fissured tongue, median rhomboid glossitis, lingual thyroid), loss of sensation, traumatic ulcers, infections (candidiasis), neoplastic lesions, hematological disorders (anemia, hemangioma), allergic conditions and neuromuscular lesions.",
+  "explanation": "p.57-58."
+ },
+ {
+  "question": "Case history and clinical examination of oral ulcers (10m)",
+  "type": "written",
+  "verified": true,
+  "repeats": 1,
+  "exams": [
+   "Final 2015"
+  ],
+  "answer": "Case history of an oral ulcer: chief complaint in the patient's words, then history of the complaint - onset (sudden/gradual), duration (acute vs chronic; a single ulcer persisting over 2 weeks raises suspicion), course (recurrent/intermittent/remission-exacerbation), site and distribution (solitary/multiple, unilateral/bilateral), precipitating factors (trauma, foods, stress), associated phenomena (fever, skin/genital/eye lesions), relieving factors and previous medications; past medical, dental and drug history. Clinical examination: inspect the ulcer's site, size, shape, number, floor (granulation, slough, membrane), edges (raised, everted, punched-out, undermined) and surrounding mucosa; palpate the base and margins for induration (malignancy) and tenderness, and palpate the regional lymph nodes; consider supplementary aids (biopsy, CBC, radiographs). Examples: traumatic ulcer (solitary, at trauma site), recurrent aphthous ulcer (recurrent, painful, non-keratinized mucosa), malignant ulcer (indurated base, everted edges, usually painless early).",
+  "explanation": "p.12-15 (history), p.38 (ulcer examination), p.49-50 (lymph nodes)."
+ }
+]
